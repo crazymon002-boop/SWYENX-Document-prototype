@@ -1,0 +1,7 @@
+field,example,meaning_or_unit
+sample_id,SAMPLE-0001,Synthetic identifier; preserve as text
+timestamp,2026-01-01T08:00:00Z,ISO-8601 UTC timestamp
+sensor,voltage,voltage/current/temperature sensor category
+value,42,Fictional reading; unit not supplied
+threshold,60,Fictional threshold on same scale
+status,open,open/pending/closed source label

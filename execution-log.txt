@@ -1,0 +1,6 @@
+Records read: 24
+Valid records: 24
+Invalid records: 0
+ALERT records: 13
+NORMAL records: 11
+Output: prototype-output.csv

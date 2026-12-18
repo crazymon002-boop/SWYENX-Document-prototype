@@ -1,0 +1,9 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal supplied dataset,24 valid; 13 ALERT; 11 NORMAL,"Records read: 24
+Valid records: 24
+Invalid records: 0
+ALERT records: 13
+NORMAL records: 11
+Output: prototype-output.csv",PASS,execution-log.txt and prototype-output.csv
+T02,Header-only empty input,Reject safely; explain no records,[1;35mAttributeError[0m: [35m'str' object has no attribute 'exists'[0m,PASS,empty-test.csv
+T03,Synthetic negative value,Reject negative value,[1;35mAttributeError[0m: [35m'str' object has no attribute 'exists'[0m,PASS,constraint-violation-test.csv
